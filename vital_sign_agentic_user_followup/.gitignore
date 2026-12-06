@@ -1,0 +1,10 @@
+vitals.db
+reports/
+import_config.json
+notify_config.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/

@@ -1,0 +1,63 @@
+{
+  "_comment": "Copy to import_config.json and change the table/column names on the RIGHT-hand side to match sir's database. Keys on the left are fixed. Delete any line you don't have (use null).",
+
+  "source": {
+    "url": "sqlite:///hospital.db",
+    "_examples": ["sqlite:///C:/data/hospital.db", "postgresql://user:pass@host:5432/hospital", "mysql+pymysql://user:pass@host/hospital", "csv:///C:/data/export_folder"]
+  },
+
+  "patients": {
+    "table": "patient_info",
+    "_query_alternative": "Instead of 'table' you can give \"query\": \"SELECT ... FROM ... JOIN ...\"",
+    "columns": {
+      "patient_id": "pid",
+      "name": "full_name",
+      "age": null,
+      "dob": "date_of_birth",
+      "sex": "gender",
+      "notes": null
+    },
+    "conditions": {"table": "diagnoses", "patient_id": "pid", "value": "diagnosis"},
+    "medications": {"column": "current_meds", "separator": ";"},
+    "emergency_contact": {"name_column": "kin_name", "phone_column": "kin_phone"}
+  },
+
+  "readings": {
+    "format": "wide",
+    "table": "vitals",
+    "where": null,
+    "patient_id": "pid",
+    "timestamp": "measured_at",
+    "columns": {
+      "sbp": "systolic",
+      "dbp": "diastolic",
+      "hr": "pulse",
+      "rr": "resp_rate",
+      "spo2": "spo2",
+      "bgl": "glucose"
+    },
+    "units": {"bgl": "mmol/L", "spo2": "%"},
+    "context_columns": {"fasting": "fasting_flag", "rested": null}
+  },
+
+  "_long_format_example": {
+    "format": "long",
+    "table": "observations",
+    "patient_id": "pid",
+    "timestamp": "obs_time",
+    "vital_column": "parameter",
+    "value_column": "value",
+    "unit_column": "unit",
+    "vital_names": {
+      "sbp": ["Systolic BP", "SBP"],
+      "dbp": ["Diastolic BP", "DBP"],
+      "hr": ["Heart Rate", "Pulse"],
+      "rr": ["Respiratory Rate"],
+      "spo2": ["SpO2", "Oxygen Saturation"],
+      "bgl": ["Blood Glucose", "Glucose"]
+    }
+  },
+
+  "daily_aggregation": "mean",
+  "_daily_aggregation_options": "mean | latest | first  (our database keeps one reading per patient per day)"
+}

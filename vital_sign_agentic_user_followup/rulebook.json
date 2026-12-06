@@ -1,0 +1,111 @@
+{
+  "version": "0.3-synthetic-prototype",
+  "_note": "Prototype thresholds only. They must be reviewed by a qualified clinician before any real-world use.",
+  "vitals": {
+    "sbp": {
+      "unit": "mmHg",
+      "normal": [
+        100,
+        129
+      ],
+      "severe_low": 90,
+      "severe_high": 180,
+      "plausible": [
+        40,
+        300
+      ]
+    },
+    "dbp": {
+      "unit": "mmHg",
+      "normal": [
+        60,
+        84
+      ],
+      "severe_low": 50,
+      "severe_high": 120,
+      "plausible": [
+        20,
+        200
+      ]
+    },
+    "hr": {
+      "unit": "bpm",
+      "normal": [
+        60,
+        100
+      ],
+      "severe_low": 40,
+      "severe_high": 130,
+      "plausible": [
+        15,
+        250
+      ]
+    },
+    "rr": {
+      "unit": "breaths/min",
+      "normal": [
+        12,
+        20
+      ],
+      "severe_low": 8,
+      "severe_high": 25,
+      "plausible": [
+        4,
+        60
+      ]
+    },
+    "spo2": {
+      "unit": "%",
+      "normal": [
+        95,
+        100
+      ],
+      "severe_low": 91,
+      "severe_high": null,
+      "plausible": [
+        50,
+        100
+      ]
+    },
+    "bgl": {
+      "unit": "mg/dL",
+      "normal": [
+        70,
+        140
+      ],
+      "severe_low": 53,
+      "severe_high": 300,
+      "plausible": [
+        20,
+        900
+      ]
+    }
+  },
+  "combination_rules": [
+    {
+      "if_abnormal_all": [
+        "spo2",
+        "rr",
+        "hr"
+      ],
+      "escalate_to": "SEVERE",
+      "reason": "Synthetic prototype combination rule: low oxygen saturation with abnormal breathing rate and heart rate requires escalation."
+    }
+  ],
+  "confidence": {
+    "_note": "Prototype confidence settings. 'margin' is roughly the measurement-to-measurement variability of each vital; values closer than one margin to a decision boundary are treated as borderline.",
+    "threshold": 0.6,
+    "high": 0.8,
+    "margin": {
+      "sbp": 5,
+      "dbp": 4,
+      "hr": 5,
+      "rr": 2,
+      "spo2": 1.5,
+      "bgl": 10
+    },
+    "history_days_target": 7,
+    "extended_history_days": 90,
+    "stale_after_days": 14
+  }
+}

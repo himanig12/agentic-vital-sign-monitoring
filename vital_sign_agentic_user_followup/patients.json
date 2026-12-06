@@ -1,0 +1,3958 @@
+{
+  "P001": {
+    "name": "Synthetic Patient 01",
+    "age": 60,
+    "sex": "female",
+    "conditions": [
+      "hypothyroidism"
+    ],
+    "medications": [
+      "levothyroxine"
+    ],
+    "baseline": {
+      "sbp": [
+        126.1,
+        133.7
+      ],
+      "dbp": [
+        86.2,
+        92.8
+      ],
+      "hr": [
+        65.1,
+        71.4
+      ],
+      "rr": [
+        13.6,
+        16.4
+      ],
+      "spo2": [
+        96.5,
+        98.3
+      ],
+      "bgl": [
+        87.9,
+        97.1
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 128,
+          "dbp": 88,
+          "hr": 68,
+          "rr": 15,
+          "spo2": 97.0,
+          "bgl": 91
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 132,
+          "dbp": 91,
+          "hr": 70,
+          "rr": 15,
+          "spo2": 97.5,
+          "bgl": 94
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 129,
+          "dbp": 89,
+          "hr": 67,
+          "rr": 14,
+          "spo2": 98.0,
+          "bgl": 90
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 131,
+          "dbp": 92,
+          "hr": 69,
+          "rr": 16,
+          "spo2": 96.8,
+          "bgl": 95
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 127,
+          "dbp": 87,
+          "hr": 66,
+          "rr": 15,
+          "spo2": 97.2,
+          "bgl": 93
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 133,
+          "dbp": 90,
+          "hr": 71,
+          "rr": 15,
+          "spo2": 97.8,
+          "bgl": 92
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 130,
+          "dbp": 91,
+          "hr": 68,
+          "rr": 16,
+          "spo2": 97.1,
+          "bgl": 96
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 129,
+          "dbp": 88,
+          "hr": 67,
+          "rr": 14,
+          "spo2": 98.1,
+          "bgl": 89
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P002": {
+    "name": "Synthetic Patient 02",
+    "age": 75,
+    "sex": "female",
+    "conditions": [],
+    "medications": [],
+    "baseline": {
+      "sbp": [
+        107.6,
+        119.6
+      ],
+      "dbp": [
+        70.4,
+        82.9
+      ],
+      "hr": [
+        67.0,
+        80.5
+      ],
+      "rr": [
+        13.4,
+        16.1
+      ],
+      "spo2": [
+        96.7,
+        98.6
+      ],
+      "bgl": [
+        74.4,
+        98.3
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 76.0,
+          "hr": 78.0,
+          "rr": 15.0,
+          "spo2": 97.7,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 77.0,
+          "hr": 77.0,
+          "rr": 14.0,
+          "spo2": 97.3,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 75.0,
+          "hr": 75.0,
+          "rr": 14.0,
+          "spo2": 97.5,
+          "bgl": 83.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 113.0,
+          "dbp": 84.0,
+          "hr": 67.0,
+          "rr": 15.0,
+          "spo2": 97.6,
+          "bgl": 90.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 73.0,
+          "hr": 74.0,
+          "rr": 15.0,
+          "spo2": 97.0,
+          "bgl": 83.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 75.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 97.7,
+          "bgl": 78.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 75.0,
+          "hr": 70.0,
+          "rr": 15.0,
+          "spo2": 98.8,
+          "bgl": 81.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 78.0,
+          "hr": 74.0,
+          "rr": 14.0,
+          "spo2": 97.6,
+          "bgl": 86.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P003": {
+    "name": "Synthetic Patient 03",
+    "age": 32,
+    "sex": "male",
+    "conditions": [
+      "hypertension"
+    ],
+    "medications": [
+      "amlodipine"
+    ],
+    "baseline": {
+      "sbp": [
+        126.0,
+        145.3
+      ],
+      "dbp": [
+        83.2,
+        96.3
+      ],
+      "hr": [
+        70.0,
+        79.2
+      ],
+      "rr": [
+        13.3,
+        19.2
+      ],
+      "spo2": [
+        95.0,
+        97.9
+      ],
+      "bgl": [
+        95.4,
+        117.1
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 138.0,
+          "dbp": 89.0,
+          "hr": 74.0,
+          "rr": 16.0,
+          "spo2": 95.8,
+          "bgl": 109.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 96.0,
+          "hr": 80.0,
+          "rr": 18.0,
+          "spo2": 96.8,
+          "bgl": 109.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 90.0,
+          "hr": 74.0,
+          "rr": 17.0,
+          "spo2": 97.4,
+          "bgl": 106.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 88.0,
+          "hr": 74.0,
+          "rr": 14.0,
+          "spo2": 96.1,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 92.0,
+          "hr": 72.0,
+          "rr": 17.0,
+          "spo2": 97.4,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 84.0,
+          "hr": 76.0,
+          "rr": 18.0,
+          "spo2": 96.1,
+          "bgl": 108.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 88.0,
+          "hr": 74.0,
+          "rr": 14.0,
+          "spo2": 96.9,
+          "bgl": 110.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 146.0,
+          "dbp": 91.0,
+          "hr": 73.0,
+          "rr": 16.0,
+          "spo2": 95.2,
+          "bgl": 113.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P004": {
+    "name": "Synthetic Patient 04",
+    "age": 38,
+    "sex": "male",
+    "conditions": [
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        110.1,
+        135.2
+      ],
+      "dbp": [
+        73.6,
+        82.9
+      ],
+      "hr": [
+        69.7,
+        82.3
+      ],
+      "rr": [
+        13.9,
+        18.6
+      ],
+      "spo2": [
+        95.1,
+        98.7
+      ],
+      "bgl": [
+        118.2,
+        154.6
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 77.0,
+          "hr": 73.0,
+          "rr": 14.0,
+          "spo2": 96.8,
+          "bgl": 131.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 80.0,
+          "hr": 79.0,
+          "rr": 17.0,
+          "spo2": 96.5,
+          "bgl": 134.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 79.0,
+          "hr": 79.0,
+          "rr": 16.0,
+          "spo2": 96.7,
+          "bgl": 117.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 78.0,
+          "hr": 76.0,
+          "rr": 18.0,
+          "spo2": 98.6,
+          "bgl": 143.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 80.0,
+          "hr": 79.0,
+          "rr": 15.0,
+          "spo2": 96.7,
+          "bgl": 142.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 75.0,
+          "hr": 70.0,
+          "rr": 17.0,
+          "spo2": 96.0,
+          "bgl": 145.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 127.0,
+          "dbp": 75.0,
+          "hr": 78.0,
+          "rr": 16.0,
+          "spo2": 95.9,
+          "bgl": 146.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 82.0,
+          "hr": 74.0,
+          "rr": 17.0,
+          "spo2": 98.1,
+          "bgl": 133.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P005": {
+    "name": "Synthetic Patient 05",
+    "age": 78,
+    "sex": "male",
+    "conditions": [
+      "asthma"
+    ],
+    "medications": [
+      "budesonide-formoterol"
+    ],
+    "baseline": {
+      "sbp": [
+        109.9,
+        126.4
+      ],
+      "dbp": [
+        66.0,
+        77.3
+      ],
+      "hr": [
+        69.2,
+        86.8
+      ],
+      "rr": [
+        16.6,
+        19.4
+      ],
+      "spo2": [
+        94.9,
+        97.0
+      ],
+      "bgl": [
+        84.7,
+        106.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 70.0,
+          "hr": 74.0,
+          "rr": 19.0,
+          "spo2": 96.1,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 73.0,
+          "hr": 70.0,
+          "rr": 18.0,
+          "spo2": 95.8,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 75.0,
+          "hr": 84.0,
+          "rr": 19.0,
+          "spo2": 95.9,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 71.0,
+          "hr": 76.0,
+          "rr": 18.0,
+          "spo2": 95.5,
+          "bgl": 97.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 72.0,
+          "hr": 83.0,
+          "rr": 17.0,
+          "spo2": 96.6,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 67.0,
+          "hr": 78.0,
+          "rr": 17.0,
+          "spo2": 94.8,
+          "bgl": 87.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 113.0,
+          "dbp": 69.0,
+          "hr": 81.0,
+          "rr": 18.0,
+          "spo2": 96.4,
+          "bgl": 88.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 76.0,
+          "hr": 78.0,
+          "rr": 18.0,
+          "spo2": 96.2,
+          "bgl": 104.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P006": {
+    "name": "Synthetic Patient 06",
+    "age": 24,
+    "sex": "male",
+    "conditions": [
+      "hyperlipidemia"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "baseline": {
+      "sbp": [
+        114.8,
+        134.4
+      ],
+      "dbp": [
+        71.6,
+        85.9
+      ],
+      "hr": [
+        65.3,
+        78.2
+      ],
+      "rr": [
+        12.2,
+        17.1
+      ],
+      "spo2": [
+        97.0,
+        99.3
+      ],
+      "bgl": [
+        86.0,
+        112.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 129.0,
+          "dbp": 78.0,
+          "hr": 74.0,
+          "rr": 14.0,
+          "spo2": 97.8,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 80.0,
+          "hr": 73.0,
+          "rr": 17.0,
+          "spo2": 97.0,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 84.0,
+          "hr": 71.0,
+          "rr": 14.0,
+          "spo2": 98.7,
+          "bgl": 90.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 79.0,
+          "hr": 65.0,
+          "rr": 13.0,
+          "spo2": 98.4,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 80.0,
+          "hr": 76.0,
+          "rr": 16.0,
+          "spo2": 98.7,
+          "bgl": 111.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 75.0,
+          "hr": 69.0,
+          "rr": 14.0,
+          "spo2": 98.7,
+          "bgl": 104.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 72.0,
+          "hr": 72.0,
+          "rr": 14.0,
+          "spo2": 97.9,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 82.0,
+          "hr": 74.0,
+          "rr": 15.0,
+          "spo2": 97.9,
+          "bgl": 105.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P007": {
+    "name": "Synthetic Patient 07",
+    "age": 66,
+    "sex": "female",
+    "conditions": [
+      "hypothyroidism",
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "levothyroxine",
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        124.1,
+        135.7
+      ],
+      "dbp": [
+        78.9,
+        91.6
+      ],
+      "hr": [
+        59.8,
+        75.5
+      ],
+      "rr": [
+        12.2,
+        17.3
+      ],
+      "spo2": [
+        95.1,
+        98.8
+      ],
+      "bgl": [
+        132.2,
+        154.6
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 84.0,
+          "hr": 65.0,
+          "rr": 15.0,
+          "spo2": 96.1,
+          "bgl": 145.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 83.0,
+          "hr": 73.0,
+          "rr": 15.0,
+          "spo2": 96.0,
+          "bgl": 154.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 82.0,
+          "hr": 71.0,
+          "rr": 17.0,
+          "spo2": 97.2,
+          "bgl": 146.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 129.0,
+          "dbp": 84.0,
+          "hr": 61.0,
+          "rr": 14.0,
+          "spo2": 97.6,
+          "bgl": 144.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 87.0,
+          "hr": 71.0,
+          "rr": 13.0,
+          "spo2": 97.2,
+          "bgl": 143.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 89.0,
+          "hr": 66.0,
+          "rr": 13.0,
+          "spo2": 97.5,
+          "bgl": 133.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 91.0,
+          "hr": 64.0,
+          "rr": 15.0,
+          "spo2": 95.5,
+          "bgl": 143.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 82.0,
+          "hr": 70.0,
+          "rr": 16.0,
+          "spo2": 98.5,
+          "bgl": 139.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P008": {
+    "name": "Synthetic Patient 08",
+    "age": 73,
+    "sex": "male",
+    "conditions": [
+      "hypertension",
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "amlodipine",
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        126.1,
+        152.2
+      ],
+      "dbp": [
+        88.8,
+        93.5
+      ],
+      "hr": [
+        72.3,
+        87.7
+      ],
+      "rr": [
+        13.4,
+        18.1
+      ],
+      "spo2": [
+        95.2,
+        97.6
+      ],
+      "bgl": [
+        133.0,
+        163.2
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 127.0,
+          "dbp": 91.0,
+          "hr": 77.0,
+          "rr": 16.0,
+          "spo2": 97.3,
+          "bgl": 155.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 93.0,
+          "hr": 81.0,
+          "rr": 16.0,
+          "spo2": 96.1,
+          "bgl": 157.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 148.0,
+          "dbp": 91.0,
+          "hr": 87.0,
+          "rr": 16.0,
+          "spo2": 97.1,
+          "bgl": 144.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 139.0,
+          "dbp": 90.0,
+          "hr": 77.0,
+          "rr": 17.0,
+          "spo2": 96.7,
+          "bgl": 146.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 144.0,
+          "dbp": 92.0,
+          "hr": 82.0,
+          "rr": 15.0,
+          "spo2": 96.5,
+          "bgl": 147.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 144.0,
+          "dbp": 92.0,
+          "hr": 79.0,
+          "rr": 17.0,
+          "spo2": 95.3,
+          "bgl": 132.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 91.0,
+          "hr": 74.0,
+          "rr": 16.0,
+          "spo2": 96.2,
+          "bgl": 149.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 143.0,
+          "dbp": 89.0,
+          "hr": 83.0,
+          "rr": 13.0,
+          "spo2": 96.2,
+          "bgl": 155.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P009": {
+    "name": "Synthetic Patient 09",
+    "age": 70,
+    "sex": "male",
+    "conditions": [
+      "chronic kidney disease"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "baseline": {
+      "sbp": [
+        122.5,
+        138.2
+      ],
+      "dbp": [
+        75.5,
+        87.5
+      ],
+      "hr": [
+        67.1,
+        79.9
+      ],
+      "rr": [
+        14.0,
+        18.2
+      ],
+      "spo2": [
+        94.9,
+        99.0
+      ],
+      "bgl": [
+        89.3,
+        113.4
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 86.0,
+          "hr": 79.0,
+          "rr": 17.0,
+          "spo2": 97.5,
+          "bgl": 111.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 85.0,
+          "hr": 73.0,
+          "rr": 15.0,
+          "spo2": 97.8,
+          "bgl": 105.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 84.0,
+          "hr": 77.0,
+          "rr": 15.0,
+          "spo2": 96.8,
+          "bgl": 105.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 78.0,
+          "hr": 70.0,
+          "rr": 16.0,
+          "spo2": 97.5,
+          "bgl": 100.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 82.0,
+          "hr": 70.0,
+          "rr": 15.0,
+          "spo2": 97.2,
+          "bgl": 92.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 80.0,
+          "hr": 72.0,
+          "rr": 17.0,
+          "spo2": 97.7,
+          "bgl": 106.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 78.0,
+          "hr": 76.0,
+          "rr": 18.0,
+          "spo2": 96.8,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 138.0,
+          "dbp": 79.0,
+          "hr": 71.0,
+          "rr": 16.0,
+          "spo2": 94.4,
+          "bgl": 97.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P010": {
+    "name": "Synthetic Patient 10",
+    "age": 70,
+    "sex": "male",
+    "conditions": [
+      "iron-deficiency anemia"
+    ],
+    "medications": [
+      "iron supplement"
+    ],
+    "baseline": {
+      "sbp": [
+        109.7,
+        122.3
+      ],
+      "dbp": [
+        64.4,
+        75.8
+      ],
+      "hr": [
+        78.2,
+        92.5
+      ],
+      "rr": [
+        15.1,
+        18.4
+      ],
+      "spo2": [
+        94.9,
+        97.2
+      ],
+      "bgl": [
+        84.1,
+        107.1
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 67.0,
+          "hr": 81.0,
+          "rr": 16.0,
+          "spo2": 97.2,
+          "bgl": 90.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 120.0,
+          "dbp": 73.0,
+          "hr": 83.0,
+          "rr": 17.0,
+          "spo2": 95.9,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 74.0,
+          "hr": 83.0,
+          "rr": 17.0,
+          "spo2": 95.9,
+          "bgl": 98.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 73.0,
+          "hr": 86.0,
+          "rr": 17.0,
+          "spo2": 95.9,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 68.0,
+          "hr": 83.0,
+          "rr": 17.0,
+          "spo2": 95.7,
+          "bgl": 98.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 66.0,
+          "hr": 92.0,
+          "rr": 17.0,
+          "spo2": 96.8,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 71.0,
+          "hr": 85.0,
+          "rr": 15.0,
+          "spo2": 95.5,
+          "bgl": 106.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 69.0,
+          "hr": 90.0,
+          "rr": 18.0,
+          "spo2": 95.5,
+          "bgl": 85.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P011": {
+    "name": "Synthetic Patient 11",
+    "age": 23,
+    "sex": "female",
+    "conditions": [],
+    "medications": [],
+    "baseline": {
+      "sbp": [
+        111.8,
+        122.2
+      ],
+      "dbp": [
+        70.8,
+        81.2
+      ],
+      "hr": [
+        65.2,
+        81.0
+      ],
+      "rr": [
+        13.6,
+        17.9
+      ],
+      "spo2": [
+        96.2,
+        99.3
+      ],
+      "bgl": [
+        81.9,
+        104.3
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 71.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 98.7,
+          "bgl": 89.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 79.0,
+          "hr": 68.0,
+          "rr": 16.0,
+          "spo2": 97.2,
+          "bgl": 91.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 79.0,
+          "hr": 68.0,
+          "rr": 15.0,
+          "spo2": 98.1,
+          "bgl": 81.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 75.0,
+          "hr": 76.0,
+          "rr": 16.0,
+          "spo2": 97.3,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 78.0,
+          "hr": 73.0,
+          "rr": 14.0,
+          "spo2": 98.5,
+          "bgl": 98.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 74.0,
+          "hr": 75.0,
+          "rr": 18.0,
+          "spo2": 97.3,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 77.0,
+          "hr": 70.0,
+          "rr": 16.0,
+          "spo2": 96.3,
+          "bgl": 97.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 75.0,
+          "hr": 80.0,
+          "rr": 15.0,
+          "spo2": 98.5,
+          "bgl": 96.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P012": {
+    "name": "Synthetic Patient 12",
+    "age": 62,
+    "sex": "male",
+    "conditions": [
+      "hypertension"
+    ],
+    "medications": [
+      "amlodipine"
+    ],
+    "baseline": {
+      "sbp": [
+        127.6,
+        144.4
+      ],
+      "dbp": [
+        81.2,
+        93.5
+      ],
+      "hr": [
+        66.4,
+        82.6
+      ],
+      "rr": [
+        13.9,
+        17.3
+      ],
+      "spo2": [
+        95.2,
+        99.2
+      ],
+      "bgl": [
+        92.9,
+        109.9
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 136.0,
+          "dbp": 90.0,
+          "hr": 75.0,
+          "rr": 15.0,
+          "spo2": 95.5,
+          "bgl": 103.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 144.0,
+          "dbp": 90.0,
+          "hr": 83.0,
+          "rr": 17.0,
+          "spo2": 99.4,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 133.0,
+          "dbp": 84.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 97.0,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 135.0,
+          "dbp": 85.0,
+          "hr": 72.0,
+          "rr": 15.0,
+          "spo2": 97.5,
+          "bgl": 105.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 86.0,
+          "hr": 72.0,
+          "rr": 15.0,
+          "spo2": 96.9,
+          "bgl": 98.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 141.0,
+          "dbp": 93.0,
+          "hr": 70.0,
+          "rr": 17.0,
+          "spo2": 97.3,
+          "bgl": 109.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 136.0,
+          "dbp": 84.0,
+          "hr": 71.0,
+          "rr": 15.0,
+          "spo2": 96.8,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 87.0,
+          "hr": 78.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 96.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P013": {
+    "name": "Synthetic Patient 13",
+    "age": 46,
+    "sex": "male",
+    "conditions": [
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        114.5,
+        127.8
+      ],
+      "dbp": [
+        74.5,
+        82.0
+      ],
+      "hr": [
+        70.8,
+        84.7
+      ],
+      "rr": [
+        14.6,
+        17.9
+      ],
+      "spo2": [
+        95.9,
+        98.3
+      ],
+      "bgl": [
+        120.9,
+        153.3
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 80.0,
+          "hr": 84.0,
+          "rr": 17.0,
+          "spo2": 95.8,
+          "bgl": 140.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 82.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 96.8,
+          "bgl": 136.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 77.0,
+          "hr": 82.0,
+          "rr": 15.0,
+          "spo2": 96.8,
+          "bgl": 138.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 79.0,
+          "hr": 77.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 128.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 78.0,
+          "hr": 78.0,
+          "rr": 16.0,
+          "spo2": 97.8,
+          "bgl": 129.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 77.0,
+          "hr": 78.0,
+          "rr": 17.0,
+          "spo2": 97.7,
+          "bgl": 129.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 77.0,
+          "hr": 75.0,
+          "rr": 17.0,
+          "spo2": 96.9,
+          "bgl": 153.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 76.0,
+          "hr": 73.0,
+          "rr": 17.0,
+          "spo2": 97.5,
+          "bgl": 144.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P014": {
+    "name": "Synthetic Patient 14",
+    "age": 29,
+    "sex": "female",
+    "conditions": [
+      "asthma"
+    ],
+    "medications": [
+      "budesonide-formoterol"
+    ],
+    "baseline": {
+      "sbp": [
+        105.8,
+        126.4
+      ],
+      "dbp": [
+        72.3,
+        78.2
+      ],
+      "hr": [
+        69.1,
+        87.9
+      ],
+      "rr": [
+        16.3,
+        19.7
+      ],
+      "spo2": [
+        94.9,
+        96.5
+      ],
+      "bgl": [
+        76.3,
+        115.7
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 76.0,
+          "hr": 79.0,
+          "rr": 17.0,
+          "spo2": 95.5,
+          "bgl": 104.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 123.0,
+          "dbp": 73.0,
+          "hr": 77.0,
+          "rr": 19.0,
+          "spo2": 95.4,
+          "bgl": 82.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 110.0,
+          "dbp": 76.0,
+          "hr": 73.0,
+          "rr": 18.0,
+          "spo2": 95.6,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 77.0,
+          "hr": 86.0,
+          "rr": 19.0,
+          "spo2": 96.4,
+          "bgl": 87.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 113.0,
+          "dbp": 73.0,
+          "hr": 78.0,
+          "rr": 17.0,
+          "spo2": 95.2,
+          "bgl": 115.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 120.0,
+          "dbp": 75.0,
+          "hr": 80.0,
+          "rr": 19.0,
+          "spo2": 96.0,
+          "bgl": 90.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 113.0,
+          "dbp": 75.0,
+          "hr": 71.0,
+          "rr": 18.0,
+          "spo2": 95.5,
+          "bgl": 97.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 77.0,
+          "hr": 84.0,
+          "rr": 17.0,
+          "spo2": 96.2,
+          "bgl": 92.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P015": {
+    "name": "Synthetic Patient 15",
+    "age": 64,
+    "sex": "female",
+    "conditions": [
+      "hyperlipidemia"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "baseline": {
+      "sbp": [
+        115.4,
+        133.1
+      ],
+      "dbp": [
+        76.7,
+        85.1
+      ],
+      "hr": [
+        62.0,
+        81.3
+      ],
+      "rr": [
+        13.1,
+        16.4
+      ],
+      "spo2": [
+        97.4,
+        98.7
+      ],
+      "bgl": [
+        82.6,
+        120.2
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 79.0,
+          "hr": 72.0,
+          "rr": 15.0,
+          "spo2": 98.7,
+          "bgl": 84.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 81.0,
+          "hr": 67.0,
+          "rr": 13.0,
+          "spo2": 98.0,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 123.0,
+          "dbp": 80.0,
+          "hr": 74.0,
+          "rr": 16.0,
+          "spo2": 98.4,
+          "bgl": 114.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 79.0,
+          "hr": 76.0,
+          "rr": 15.0,
+          "spo2": 98.1,
+          "bgl": 112.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 81.0,
+          "hr": 66.0,
+          "rr": 15.0,
+          "spo2": 97.9,
+          "bgl": 108.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 81.0,
+          "hr": 81.0,
+          "rr": 15.0,
+          "spo2": 97.6,
+          "bgl": 93.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 86.0,
+          "hr": 68.0,
+          "rr": 15.0,
+          "spo2": 97.8,
+          "bgl": 103.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 80.0,
+          "hr": 69.0,
+          "rr": 14.0,
+          "spo2": 97.8,
+          "bgl": 98.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P016": {
+    "name": "Synthetic Patient 16",
+    "age": 73,
+    "sex": "male",
+    "conditions": [
+      "hypothyroidism",
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "levothyroxine",
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        120.0,
+        136.2
+      ],
+      "dbp": [
+        81.0,
+        89.0
+      ],
+      "hr": [
+        60.1,
+        74.4
+      ],
+      "rr": [
+        13.9,
+        16.3
+      ],
+      "spo2": [
+        95.4,
+        98.4
+      ],
+      "bgl": [
+        124.3,
+        162.4
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 85.0,
+          "hr": 65.0,
+          "rr": 15.0,
+          "spo2": 97.3,
+          "bgl": 147.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 133.0,
+          "dbp": 84.0,
+          "hr": 73.0,
+          "rr": 16.0,
+          "spo2": 97.8,
+          "bgl": 131.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 85.0,
+          "hr": 69.0,
+          "rr": 15.0,
+          "spo2": 97.9,
+          "bgl": 139.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 83.0,
+          "hr": 70.0,
+          "rr": 15.0,
+          "spo2": 95.8,
+          "bgl": 137.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 86.0,
+          "hr": 61.0,
+          "rr": 15.0,
+          "spo2": 97.0,
+          "bgl": 146.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 89.0,
+          "hr": 64.0,
+          "rr": 15.0,
+          "spo2": 96.2,
+          "bgl": 136.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 82.0,
+          "hr": 67.0,
+          "rr": 14.0,
+          "spo2": 96.0,
+          "bgl": 164.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 86.0,
+          "hr": 69.0,
+          "rr": 16.0,
+          "spo2": 97.1,
+          "bgl": 147.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P017": {
+    "name": "Synthetic Patient 17",
+    "age": 60,
+    "sex": "male",
+    "conditions": [
+      "hypertension",
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "amlodipine",
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        136.5,
+        146.5
+      ],
+      "dbp": [
+        85.5,
+        94.0
+      ],
+      "hr": [
+        67.4,
+        88.1
+      ],
+      "rr": [
+        12.9,
+        17.6
+      ],
+      "spo2": [
+        96.5,
+        98.4
+      ],
+      "bgl": [
+        135.0,
+        173.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 146.0,
+          "dbp": 86.0,
+          "hr": 74.0,
+          "rr": 16.0,
+          "spo2": 96.5,
+          "bgl": 150.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 140.0,
+          "dbp": 90.0,
+          "hr": 78.0,
+          "rr": 14.0,
+          "spo2": 97.3,
+          "bgl": 158.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 141.0,
+          "dbp": 90.0,
+          "hr": 70.0,
+          "rr": 15.0,
+          "spo2": 97.1,
+          "bgl": 144.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 140.0,
+          "dbp": 91.0,
+          "hr": 81.0,
+          "rr": 17.0,
+          "spo2": 97.7,
+          "bgl": 140.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 142.0,
+          "dbp": 90.0,
+          "hr": 71.0,
+          "rr": 14.0,
+          "spo2": 97.3,
+          "bgl": 166.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 93.0,
+          "hr": 84.0,
+          "rr": 14.0,
+          "spo2": 98.0,
+          "bgl": 157.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 143.0,
+          "dbp": 91.0,
+          "hr": 80.0,
+          "rr": 17.0,
+          "spo2": 97.9,
+          "bgl": 170.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 143.0,
+          "dbp": 87.0,
+          "hr": 84.0,
+          "rr": 15.0,
+          "spo2": 97.8,
+          "bgl": 150.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P018": {
+    "name": "Synthetic Patient 18",
+    "age": 67,
+    "sex": "male",
+    "conditions": [
+      "chronic kidney disease"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "baseline": {
+      "sbp": [
+        130.6,
+        141.1
+      ],
+      "dbp": [
+        74.6,
+        93.6
+      ],
+      "hr": [
+        64.1,
+        81.2
+      ],
+      "rr": [
+        14.7,
+        17.1
+      ],
+      "spo2": [
+        95.4,
+        98.5
+      ],
+      "bgl": [
+        87.8,
+        112.2
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 135.0,
+          "dbp": 82.0,
+          "hr": 65.0,
+          "rr": 16.0,
+          "spo2": 97.4,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 135.0,
+          "dbp": 88.0,
+          "hr": 71.0,
+          "rr": 15.0,
+          "spo2": 95.6,
+          "bgl": 110.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 141.0,
+          "dbp": 79.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 97.6,
+          "bgl": 100.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 85.0,
+          "hr": 69.0,
+          "rr": 17.0,
+          "spo2": 97.3,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 87.0,
+          "hr": 72.0,
+          "rr": 16.0,
+          "spo2": 98.2,
+          "bgl": 100.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 75.0,
+          "hr": 73.0,
+          "rr": 16.0,
+          "spo2": 96.4,
+          "bgl": 107.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 90.0,
+          "hr": 80.0,
+          "rr": 15.0,
+          "spo2": 96.9,
+          "bgl": 97.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 133.0,
+          "dbp": 87.0,
+          "hr": 76.0,
+          "rr": 16.0,
+          "spo2": 96.3,
+          "bgl": 90.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P019": {
+    "name": "Synthetic Patient 19",
+    "age": 38,
+    "sex": "female",
+    "conditions": [
+      "iron-deficiency anemia"
+    ],
+    "medications": [
+      "iron supplement"
+    ],
+    "baseline": {
+      "sbp": [
+        110.3,
+        120.7
+      ],
+      "dbp": [
+        65.4,
+        78.3
+      ],
+      "hr": [
+        79.4,
+        92.3
+      ],
+      "rr": [
+        14.1,
+        20.4
+      ],
+      "spo2": [
+        94.7,
+        97.4
+      ],
+      "bgl": [
+        73.7,
+        115.6
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 119.0,
+          "dbp": 72.0,
+          "hr": 84.0,
+          "rr": 16.0,
+          "spo2": 95.9,
+          "bgl": 97.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 72.0,
+          "hr": 84.0,
+          "rr": 19.0,
+          "spo2": 96.6,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 110.0,
+          "dbp": 65.0,
+          "hr": 90.0,
+          "rr": 20.0,
+          "spo2": 96.1,
+          "bgl": 98.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 69.0,
+          "hr": 81.0,
+          "rr": 16.0,
+          "spo2": 95.8,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 74.0,
+          "hr": 86.0,
+          "rr": 17.0,
+          "spo2": 95.0,
+          "bgl": 84.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 74.0,
+          "hr": 83.0,
+          "rr": 15.0,
+          "spo2": 95.4,
+          "bgl": 92.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 76.0,
+          "hr": 89.0,
+          "rr": 17.0,
+          "spo2": 96.3,
+          "bgl": 74.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 73.0,
+          "hr": 90.0,
+          "rr": 18.0,
+          "spo2": 97.3,
+          "bgl": 110.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P020": {
+    "name": "Synthetic Patient 20",
+    "age": 55,
+    "sex": "male",
+    "conditions": [],
+    "medications": [],
+    "baseline": {
+      "sbp": [
+        107.8,
+        121.4
+      ],
+      "dbp": [
+        72.8,
+        79.2
+      ],
+      "hr": [
+        63.2,
+        77.6
+      ],
+      "rr": [
+        13.7,
+        17.1
+      ],
+      "spo2": [
+        96.3,
+        99.1
+      ],
+      "bgl": [
+        81.1,
+        109.1
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 120.0,
+          "dbp": 76.0,
+          "hr": 70.0,
+          "rr": 16.0,
+          "spo2": 97.4,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 78.0,
+          "hr": 65.0,
+          "rr": 17.0,
+          "spo2": 99.3,
+          "bgl": 89.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 77.0,
+          "hr": 68.0,
+          "rr": 16.0,
+          "spo2": 97.5,
+          "bgl": 104.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 75.0,
+          "hr": 77.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 106.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 78.0,
+          "hr": 67.0,
+          "rr": 15.0,
+          "spo2": 97.7,
+          "bgl": 91.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 76.0,
+          "hr": 73.0,
+          "rr": 14.0,
+          "spo2": 96.8,
+          "bgl": 86.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 73.0,
+          "hr": 73.0,
+          "rr": 15.0,
+          "spo2": 97.3,
+          "bgl": 91.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 112.0,
+          "dbp": 75.0,
+          "hr": 70.0,
+          "rr": 15.0,
+          "spo2": 98.1,
+          "bgl": 93.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P021": {
+    "name": "Synthetic Patient 21",
+    "age": 51,
+    "sex": "female",
+    "conditions": [
+      "hypertension"
+    ],
+    "medications": [
+      "amlodipine"
+    ],
+    "baseline": {
+      "sbp": [
+        126.0,
+        142.0
+      ],
+      "dbp": [
+        82.4,
+        91.4
+      ],
+      "hr": [
+        64.0,
+        83.5
+      ],
+      "rr": [
+        14.7,
+        16.6
+      ],
+      "spo2": [
+        95.9,
+        98.6
+      ],
+      "bgl": [
+        94.2,
+        117.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 86.0,
+          "hr": 73.0,
+          "rr": 16.0,
+          "spo2": 96.0,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 139.0,
+          "dbp": 85.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 97.0,
+          "bgl": 106.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 92.0,
+          "hr": 65.0,
+          "rr": 16.0,
+          "spo2": 96.6,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 89.0,
+          "hr": 78.0,
+          "rr": 15.0,
+          "spo2": 97.6,
+          "bgl": 105.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 127.0,
+          "dbp": 85.0,
+          "hr": 75.0,
+          "rr": 15.0,
+          "spo2": 98.2,
+          "bgl": 107.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 139.0,
+          "dbp": 86.0,
+          "hr": 69.0,
+          "rr": 16.0,
+          "spo2": 97.6,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 86.0,
+          "hr": 73.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 107.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 86.0,
+          "hr": 82.0,
+          "rr": 16.0,
+          "spo2": 97.9,
+          "bgl": 120.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P022": {
+    "name": "Synthetic Patient 22",
+    "age": 52,
+    "sex": "male",
+    "conditions": [
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        116.2,
+        129.5
+      ],
+      "dbp": [
+        74.1,
+        86.6
+      ],
+      "hr": [
+        68.6,
+        85.6
+      ],
+      "rr": [
+        13.8,
+        18.0
+      ],
+      "spo2": [
+        96.0,
+        97.9
+      ],
+      "bgl": [
+        111.6,
+        155.7
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 87.0,
+          "hr": 82.0,
+          "rr": 15.0,
+          "spo2": 97.5,
+          "bgl": 129.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 78.0,
+          "hr": 86.0,
+          "rr": 18.0,
+          "spo2": 96.9,
+          "bgl": 121.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 82.0,
+          "hr": 74.0,
+          "rr": 15.0,
+          "spo2": 97.3,
+          "bgl": 132.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 79.0,
+          "hr": 73.0,
+          "rr": 15.0,
+          "spo2": 97.1,
+          "bgl": 126.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 121.0,
+          "dbp": 79.0,
+          "hr": 77.0,
+          "rr": 15.0,
+          "spo2": 97.0,
+          "bgl": 152.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 82.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 97.3,
+          "bgl": 124.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 76.0,
+          "hr": 74.0,
+          "rr": 16.0,
+          "spo2": 96.5,
+          "bgl": 134.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 80.0,
+          "hr": 76.0,
+          "rr": 17.0,
+          "spo2": 96.0,
+          "bgl": 151.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P023": {
+    "name": "Synthetic Patient 23",
+    "age": 63,
+    "sex": "male",
+    "conditions": [
+      "asthma"
+    ],
+    "medications": [
+      "budesonide-formoterol"
+    ],
+    "baseline": {
+      "sbp": [
+        108.4,
+        119.8
+      ],
+      "dbp": [
+        67.9,
+        77.6
+      ],
+      "hr": [
+        73.1,
+        86.4
+      ],
+      "rr": [
+        16.2,
+        19.0
+      ],
+      "spo2": [
+        95.3,
+        97.2
+      ],
+      "bgl": [
+        78.0,
+        108.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 77.0,
+          "hr": 80.0,
+          "rr": 18.0,
+          "spo2": 95.9,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 75.0,
+          "hr": 72.0,
+          "rr": 17.0,
+          "spo2": 97.0,
+          "bgl": 83.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 118.0,
+          "dbp": 74.0,
+          "hr": 80.0,
+          "rr": 17.0,
+          "spo2": 95.4,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 71.0,
+          "hr": 79.0,
+          "rr": 19.0,
+          "spo2": 96.0,
+          "bgl": 80.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 74.0,
+          "hr": 79.0,
+          "rr": 18.0,
+          "spo2": 96.0,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 70.0,
+          "hr": 82.0,
+          "rr": 17.0,
+          "spo2": 96.8,
+          "bgl": 92.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 110.0,
+          "dbp": 70.0,
+          "hr": 84.0,
+          "rr": 17.0,
+          "spo2": 96.4,
+          "bgl": 103.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 71.0,
+          "hr": 82.0,
+          "rr": 18.0,
+          "spo2": 96.3,
+          "bgl": 95.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P024": {
+    "name": "Synthetic Patient 24",
+    "age": 58,
+    "sex": "male",
+    "conditions": [
+      "hyperlipidemia"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "baseline": {
+      "sbp": [
+        120.1,
+        127.7
+      ],
+      "dbp": [
+        73.3,
+        87.2
+      ],
+      "hr": [
+        67.1,
+        75.9
+      ],
+      "rr": [
+        13.0,
+        16.7
+      ],
+      "spo2": [
+        96.4,
+        99.3
+      ],
+      "bgl": [
+        80.7,
+        110.3
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 120.0,
+          "dbp": 85.0,
+          "hr": 68.0,
+          "rr": 15.0,
+          "spo2": 97.1,
+          "bgl": 94.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 80.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 97.5,
+          "bgl": 111.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 122.0,
+          "dbp": 83.0,
+          "hr": 71.0,
+          "rr": 15.0,
+          "spo2": 98.8,
+          "bgl": 100.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 79.0,
+          "hr": 71.0,
+          "rr": 14.0,
+          "spo2": 96.6,
+          "bgl": 89.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 77.0,
+          "hr": 69.0,
+          "rr": 15.0,
+          "spo2": 98.5,
+          "bgl": 90.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 84.0,
+          "hr": 72.0,
+          "rr": 16.0,
+          "spo2": 98.3,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 123.0,
+          "dbp": 80.0,
+          "hr": 72.0,
+          "rr": 15.0,
+          "spo2": 98.4,
+          "bgl": 86.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 74.0,
+          "hr": 74.0,
+          "rr": 13.0,
+          "spo2": 97.7,
+          "bgl": 99.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P025": {
+    "name": "Synthetic Patient 25",
+    "age": 64,
+    "sex": "male",
+    "conditions": [
+      "hypothyroidism",
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "levothyroxine",
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        122.6,
+        131.6
+      ],
+      "dbp": [
+        79.4,
+        91.1
+      ],
+      "hr": [
+        63.3,
+        74.7
+      ],
+      "rr": [
+        13.0,
+        16.7
+      ],
+      "spo2": [
+        96.0,
+        98.3
+      ],
+      "bgl": [
+        126.7,
+        156.0
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 125.0,
+          "dbp": 82.0,
+          "hr": 69.0,
+          "rr": 15.0,
+          "spo2": 97.1,
+          "bgl": 139.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 127.0,
+          "dbp": 89.0,
+          "hr": 66.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 129.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 84.0,
+          "hr": 66.0,
+          "rr": 15.0,
+          "spo2": 98.5,
+          "bgl": 132.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 83.0,
+          "hr": 65.0,
+          "rr": 16.0,
+          "spo2": 97.3,
+          "bgl": 143.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 85.0,
+          "hr": 72.0,
+          "rr": 15.0,
+          "spo2": 96.8,
+          "bgl": 142.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 85.0,
+          "hr": 70.0,
+          "rr": 16.0,
+          "spo2": 96.5,
+          "bgl": 150.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 128.0,
+          "dbp": 91.0,
+          "hr": 73.0,
+          "rr": 14.0,
+          "spo2": 96.7,
+          "bgl": 151.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 124.0,
+          "dbp": 83.0,
+          "hr": 71.0,
+          "rr": 13.0,
+          "spo2": 97.0,
+          "bgl": 145.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P026": {
+    "name": "Synthetic Patient 26",
+    "age": 28,
+    "sex": "male",
+    "conditions": [
+      "hypertension",
+      "type 2 diabetes"
+    ],
+    "medications": [
+      "amlodipine",
+      "metformin"
+    ],
+    "baseline": {
+      "sbp": [
+        132.0,
+        148.3
+      ],
+      "dbp": [
+        82.6,
+        91.9
+      ],
+      "hr": [
+        71.8,
+        84.7
+      ],
+      "rr": [
+        13.9,
+        18.8
+      ],
+      "spo2": [
+        95.3,
+        98.8
+      ],
+      "bgl": [
+        127.2,
+        171.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 138.0,
+          "dbp": 85.0,
+          "hr": 81.0,
+          "rr": 16.0,
+          "spo2": 98.4,
+          "bgl": 142.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 139.0,
+          "dbp": 84.0,
+          "hr": 81.0,
+          "rr": 18.0,
+          "spo2": 96.2,
+          "bgl": 149.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 86.0,
+          "hr": 77.0,
+          "rr": 16.0,
+          "spo2": 97.4,
+          "bgl": 154.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 136.0,
+          "dbp": 89.0,
+          "hr": 75.0,
+          "rr": 14.0,
+          "spo2": 96.0,
+          "bgl": 134.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 142.0,
+          "dbp": 92.0,
+          "hr": 76.0,
+          "rr": 16.0,
+          "spo2": 95.9,
+          "bgl": 156.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 142.0,
+          "dbp": 87.0,
+          "hr": 84.0,
+          "rr": 18.0,
+          "spo2": 97.9,
+          "bgl": 162.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 148.0,
+          "dbp": 87.0,
+          "hr": 78.0,
+          "rr": 16.0,
+          "spo2": 97.1,
+          "bgl": 165.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 142.0,
+          "dbp": 88.0,
+          "hr": 74.0,
+          "rr": 17.0,
+          "spo2": 97.7,
+          "bgl": 134.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P027": {
+    "name": "Synthetic Patient 27",
+    "age": 22,
+    "sex": "male",
+    "conditions": [
+      "chronic kidney disease"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "baseline": {
+      "sbp": [
+        121.3,
+        141.9
+      ],
+      "dbp": [
+        78.8,
+        86.0
+      ],
+      "hr": [
+        58.5,
+        86.5
+      ],
+      "rr": [
+        13.9,
+        18.6
+      ],
+      "spo2": [
+        96.3,
+        98.1
+      ],
+      "bgl": [
+        95.4,
+        110.1
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 123.0,
+          "dbp": 84.0,
+          "hr": 67.0,
+          "rr": 17.0,
+          "spo2": 96.3,
+          "bgl": 99.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 82.0,
+          "hr": 77.0,
+          "rr": 15.0,
+          "spo2": 97.2,
+          "bgl": 101.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 137.0,
+          "dbp": 85.0,
+          "hr": 70.0,
+          "rr": 17.0,
+          "spo2": 97.2,
+          "bgl": 108.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 140.0,
+          "dbp": 84.0,
+          "hr": 76.0,
+          "rr": 17.0,
+          "spo2": 96.9,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 79.0,
+          "hr": 59.0,
+          "rr": 18.0,
+          "spo2": 97.2,
+          "bgl": 108.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 81.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 98.0,
+          "bgl": 103.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 131.0,
+          "dbp": 82.0,
+          "hr": 84.0,
+          "rr": 14.0,
+          "spo2": 97.3,
+          "bgl": 97.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 82.0,
+          "hr": 72.0,
+          "rr": 16.0,
+          "spo2": 97.6,
+          "bgl": 104.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P028": {
+    "name": "Synthetic Patient 28",
+    "age": 32,
+    "sex": "female",
+    "conditions": [
+      "iron-deficiency anemia"
+    ],
+    "medications": [
+      "iron supplement"
+    ],
+    "baseline": {
+      "sbp": [
+        106.3,
+        120.7
+      ],
+      "dbp": [
+        67.7,
+        78.0
+      ],
+      "hr": [
+        79.8,
+        96.9
+      ],
+      "rr": [
+        15.6,
+        18.4
+      ],
+      "spo2": [
+        95.1,
+        96.6
+      ],
+      "bgl": [
+        85.6,
+        107.9
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 76.0,
+          "hr": 83.0,
+          "rr": 18.0,
+          "spo2": 95.5,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 112.0,
+          "dbp": 69.0,
+          "hr": 91.0,
+          "rr": 17.0,
+          "spo2": 95.7,
+          "bgl": 102.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 115.0,
+          "dbp": 74.0,
+          "hr": 84.0,
+          "rr": 18.0,
+          "spo2": 95.8,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 108.0,
+          "dbp": 75.0,
+          "hr": 90.0,
+          "rr": 17.0,
+          "spo2": 95.5,
+          "bgl": 93.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 76.0,
+          "hr": 85.0,
+          "rr": 16.0,
+          "spo2": 96.3,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 114.0,
+          "dbp": 70.0,
+          "hr": 96.0,
+          "rr": 17.0,
+          "spo2": 95.9,
+          "bgl": 107.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 120.0,
+          "dbp": 72.0,
+          "hr": 86.0,
+          "rr": 17.0,
+          "spo2": 95.4,
+          "bgl": 98.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 71.0,
+          "hr": 92.0,
+          "rr": 16.0,
+          "spo2": 96.6,
+          "bgl": 87.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P029": {
+    "name": "Synthetic Patient 29",
+    "age": 23,
+    "sex": "female",
+    "conditions": [],
+    "medications": [],
+    "baseline": {
+      "sbp": [
+        105.8,
+        121.7
+      ],
+      "dbp": [
+        69.0,
+        81.0
+      ],
+      "hr": [
+        61.8,
+        84.2
+      ],
+      "rr": [
+        13.9,
+        16.3
+      ],
+      "spo2": [
+        96.3,
+        99.1
+      ],
+      "bgl": [
+        74.8,
+        107.7
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 74.0,
+          "hr": 76.0,
+          "rr": 15.0,
+          "spo2": 96.9,
+          "bgl": 81.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 116.0,
+          "dbp": 78.0,
+          "hr": 75.0,
+          "rr": 16.0,
+          "spo2": 98.0,
+          "bgl": 108.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 117.0,
+          "dbp": 80.0,
+          "hr": 81.0,
+          "rr": 15.0,
+          "spo2": 98.8,
+          "bgl": 95.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 70.0,
+          "hr": 62.0,
+          "rr": 16.0,
+          "spo2": 98.3,
+          "bgl": 91.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 109.0,
+          "dbp": 73.0,
+          "hr": 71.0,
+          "rr": 15.0,
+          "spo2": 97.1,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 120.0,
+          "dbp": 75.0,
+          "hr": 68.0,
+          "rr": 14.0,
+          "spo2": 96.9,
+          "bgl": 84.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 77.0,
+          "hr": 78.0,
+          "rr": 15.0,
+          "spo2": 98.3,
+          "bgl": 83.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 111.0,
+          "dbp": 73.0,
+          "hr": 73.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 92.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  },
+  "P030": {
+    "name": "Synthetic Patient 30",
+    "age": 50,
+    "sex": "male",
+    "conditions": [
+      "hypertension"
+    ],
+    "medications": [
+      "amlodipine"
+    ],
+    "baseline": {
+      "sbp": [
+        124.2,
+        144.3
+      ],
+      "dbp": [
+        82.8,
+        93.5
+      ],
+      "hr": [
+        70.5,
+        81.2
+      ],
+      "rr": [
+        13.6,
+        18.7
+      ],
+      "spo2": [
+        96.1,
+        97.9
+      ],
+      "bgl": [
+        94.2,
+        127.8
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-08-01",
+        "vitals": {
+          "sbp": 135.0,
+          "dbp": 93.0,
+          "hr": 74.0,
+          "rr": 15.0,
+          "spo2": 96.9,
+          "bgl": 115.0
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "vitals": {
+          "sbp": 130.0,
+          "dbp": 85.0,
+          "hr": 79.0,
+          "rr": 16.0,
+          "spo2": 96.9,
+          "bgl": 105.0
+        }
+      },
+      {
+        "date": "2026-08-13",
+        "vitals": {
+          "sbp": 143.0,
+          "dbp": 90.0,
+          "hr": 71.0,
+          "rr": 16.0,
+          "spo2": 96.9,
+          "bgl": 114.0
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "vitals": {
+          "sbp": 132.0,
+          "dbp": 85.0,
+          "hr": 76.0,
+          "rr": 16.0,
+          "spo2": 97.0,
+          "bgl": 96.0
+        }
+      },
+      {
+        "date": "2026-08-25",
+        "vitals": {
+          "sbp": 140.0,
+          "dbp": 87.0,
+          "hr": 75.0,
+          "rr": 17.0,
+          "spo2": 97.7,
+          "bgl": 108.0
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 89.0,
+          "hr": 77.0,
+          "rr": 19.0,
+          "spo2": 97.2,
+          "bgl": 122.0
+        }
+      },
+      {
+        "date": "2026-09-06",
+        "vitals": {
+          "sbp": 134.0,
+          "dbp": 90.0,
+          "hr": 75.0,
+          "rr": 15.0,
+          "spo2": 97.4,
+          "bgl": 106.0
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "vitals": {
+          "sbp": 126.0,
+          "dbp": 86.0,
+          "hr": 80.0,
+          "rr": 15.0,
+          "spo2": 96.0,
+          "bgl": 122.0
+        }
+      }
+    ],
+    "notes": "Synthetic prototype record generated for testing only; not a real patient.",
+    "emergency_contact": {
+      "name": "Family",
+      "phone": "9985908683"
+    }
+  }
+}

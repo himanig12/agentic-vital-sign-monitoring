@@ -1,0 +1,33 @@
+
+# Prototype Medical Knowledge Book
+
+## Blood pressure measurement
+Unexpectedly elevated blood pressure should be interpreted with measurement context.
+Useful context includes whether the person was resting before measurement, whether
+there was recent exercise, caffeine intake, acute stress, pain, or repeated readings.
+A repeat measurement can help determine whether an isolated value persists.
+
+## Heart rate
+Heart rate can vary with exercise, stress, pain, fever, medications, sleep, and other
+context. When an elevated heart rate is observed, relevant follow-up can include recent
+physical activity and associated symptoms.
+
+## Respiratory rate and oxygen saturation
+Respiratory rate and oxygen saturation should be interpreted together with symptoms
+such as shortness of breath, chest discomfort, cyanosis, or difficulty speaking.
+A low oxygen saturation reading should be rechecked when measurement quality is uncertain.
+
+## Blood glucose
+Blood glucose interpretation depends on context such as whether the measurement was
+fasting or after eating, timing of the last meal, diabetes history, medications, and
+symptoms. These contextual variables can materially affect interpretation.
+
+## Medication context
+When an abnormal vital sign is observed, it can be useful to ask whether the person's
+usual medication was taken as prescribed. The system must not recommend changing or
+stopping medication.
+
+## Safety
+Severe rule-engine findings should bypass exploratory questioning and trigger the
+urgent pathway. Retrieved knowledge can inform follow-up questions but cannot override
+hard safety thresholds.
